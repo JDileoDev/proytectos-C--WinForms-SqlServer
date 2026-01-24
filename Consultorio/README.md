@@ -44,4 +44,4 @@ Roadmap DevOps (Próximos pasos)
 
 [ ] Documentación: Generar diagramas de flujo para los eventos principales del sistema.
 
-Desarrollado por Javier Dileo - Estudiante de Ingeniería Informática.
+Desarrollado por Javier Dileo - Estudiante Tecnico Superior en Redes y Ciberseguridad.
